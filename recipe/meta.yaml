@@ -1,4 +1,4 @@
-{% set version = "1.4.1" %}
+{% set version = "1.4.2" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/n/nctoolkit/nctoolkit-{{ version }}.tar.gz
-  sha256: 020fb0e305094a0063fc2fc7ef975aadb2d3004f1b22f32f713276a3cdc2f80c
+  sha256: 75f107c64e10c23333e57593a22041af3da0cc6ba7a3681b7fb266753559bdbe
 
 build:
   number: 0
