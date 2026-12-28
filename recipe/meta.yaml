@@ -10,7 +10,7 @@ source:
   sha256: 75f107c64e10c23333e57593a22041af3da0cc6ba7a3681b7fb266753559bdbe
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -31,7 +31,8 @@ requirements:
     - multiprocess
     - ncplot >=0.3.6
     - jupyter_bokeh >=3.0.7
-    - geoviews <=1.14.0
+    - geoviews >=1.14.1
+    - jasper <4.3
 
 test:
   requires:
